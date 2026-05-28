@@ -1,0 +1,193 @@
+.testimonios {
+  background: #f4f1ff;
+}
+
+/* =========================
+   BLOQUE GRANDE CON IMAGEN
+========================= */
+.banner-grande {
+  position: relative;
+  width: 100%;
+  min-height: 750px;
+  overflow: hidden;
+}
+
+.banner-grande img {
+  width: 100%;
+  height: 750px;
+  object-fit: cover;
+  display: block;
+  filter: brightness(0.55);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.45),
+    rgba(0, 0, 0, 0.15)
+  );
+}
+
+.contenido-izquierda {
+  position: absolute;
+  top: 90px;
+  left: 70px;
+  max-width: 500px;
+  z-index: 2;
+}
+
+.contenido-izquierda h2 {
+  color: white;
+  font-size: 60px;
+  line-height: 1.05;
+  font-weight: 800;
+}
+
+.contenido-derecha {
+  position: absolute;
+  right: 70px;
+  top: 180px;
+  max-width: 470px;
+  z-index: 2;
+  color: white;
+}
+
+.mini-texto {
+  font-size: 14px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.descripcion {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contenido-derecha h3 {
+  font-size: 52px;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.contenido-derecha button {
+  background: white;
+  color: #111;
+  border: none;
+  padding: 14px 26px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contenido-derecha button:hover {
+  background: #00bcd4;
+  color: #111;
+  transform: translateY(-2px);
+}
+
+.scroll-text {
+  position: absolute;
+  bottom: 30px;
+  left: 70px;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  z-index: 2;
+}
+
+
+.innovation {
+  padding: 90px 70px;
+  background: #f4f1ff;
+}
+
+.innovation h2 {
+  text-align: center;
+  font-size: 52px;
+  font-weight: 800;
+  color: #111;
+  margin-bottom: 70px;
+}
+
+.innovation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.innovation-item {
+  border-left: 1px solid #ccc;
+  padding-left: 25px;
+}
+
+.innovation-item h4 {
+  font-size: 20px;
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.innovation-item p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.8;
+}
+@media (max-width: 992px) {
+  .banner-grande {
+    min-height: auto;
+  }
+
+  .banner-grande img {
+    height: 900px;
+  }
+
+  .contenido-izquierda {
+    top: 70px;
+    left: 30px;
+    right: 30px;
+    max-width: 100%;
+  }
+
+  .contenido-izquierda h2 {
+    font-size: 42px;
+  }
+
+  .contenido-derecha {
+    top: 280px;
+    left: 30px;
+    right: 30px;
+    max-width: 100%;
+  }
+
+  .contenido-derecha h3 {
+    font-size: 38px;
+  }
+
+  .descripcion {
+    font-size: 16px;
+  }
+
+  .scroll-text {
+    left: 30px;
+    bottom: 20px;
+  }
+
+  .innovation {
+    padding: 70px 30px;
+  }
+
+  .innovation h2 {
+    font-size: 40px;
+    margin-bottom: 45px;
+  }
+
+  .innovation-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
